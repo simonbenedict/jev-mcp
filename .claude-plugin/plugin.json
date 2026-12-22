@@ -1,0 +1,16 @@
+{
+  "name": "jev",
+  "description": "Jev judgment tools (MCP server) with the matching usage skill, running on Google Gemini Decisions.",
+  "repository": "https://github.com/simonbenedict/jev-mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "jev": {
+      "command": "npx",
+      "args": ["-y", "github:simonbenedict/jev-mcp"],
+      "env": {
+        "JEV_PROVIDER": "gemini",
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+      }
+    }
+  }
+}
